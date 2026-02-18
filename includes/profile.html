@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodieFriends | My Profile</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="profile-page desktop-layout">
+
+  <!-- Desktop Left Sidebar -->
+  <aside class="desktop-sidebar left-sidebar">
+    <div class="sidebar-content">
+      <!-- Logo -->
+      <a class="sidebar-logo" href="../index.html">
+        <img src="../images/logo.png" alt="FoodieFriends" class="logo-img">
+      </a>
+
+      <!-- Search -->
+      <div class="sidebar-search">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" placeholder="Search friends, places..." class="sidebar-search-input">
+      </div>
+
+      <!-- New Post Button - Separated -->
+      <div class="sidebar-new-post">
+        <button class="sidebar-post-btn-main" onclick="window.location.href='index.html'; localStorage.setItem('openPostModal', 'true');">
+          <div class="sidebar-post-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+          </div>
+          <span>Post</span>
+        </button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <a href="../index.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          <span>Feed</span>
+        </a>
+        <a href="friends.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span>Friends</span>
+        </a>
+        <a href="explore.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+          <span>Explore</span>
+        </a>
+        <a href="collaborations.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M16.5 12c1.38 0 2.49-1.12 2.49-2.5S17.88 7 16.5 7C15.12 7 14 8.12 14 9.5s1.12 2.5 2.5 2.5zM9 11c1.66 0 2.99-1.34 2.99-3S10.66 5 9 5C7.34 5 6 6.34 6 8s1.34 3 3 3zm7.5 3c-1.83 0-5.5.92-5.5 2.75V19h11v-2.25c0-1.83-3.67-2.75-5.5-2.75zM9 13c-2.33 0-7 1.17-7 3.5V19h7v-2.25c0-.85.33-2.34 2.37-3.47C10.5 13.1 9.66 13 9 13z"/></svg>
+          <span>Collaborations</span>
+        </a>
+      </nav>
+
+      <!-- User Profile at Bottom -->
+      <div class="sidebar-user">
+        <div class="sidebar-theme-toggle">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69zM12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+          <span>Light Mode</span>
+        </div>
+        <a href="profile.html" class="sidebar-user-card">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (1).jpeg" alt="Your profile" class="sidebar-user-avatar">
+          <div class="sidebar-user-info">
+            <span class="sidebar-user-name">Noa Balilos</span>
+            <span class="sidebar-user-role">Foodie Expert</span>
+          </div>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content profile-main">
+    <div class="content-wrapper">
+    <!-- Page Header -->
+    <header class="feed-header">
+      <h1 class="feed-title">Profile</h1>
+    </header>
+
+    <!-- Profile Header - Instagram Style -->
+    <section class="profile-header ig-style">
+      <!-- Action buttons - top right -->
+      <div class="profile-actions-top">
+        <button class="profile-icon-btn" onclick="showNotImplemented()" title="Edit Profile">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+        </button>
+        <button class="profile-icon-btn" onclick="showNotImplemented()" title="Settings">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19.14 12.94c.04-.31.06-.63.06-.94 0-.31-.02-.63-.06-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+        </button>
+      </div>
+
+      <!-- Main profile row: avatar + name + stats -->
+      <div class="profile-main-row">
+        <figure class="profile-avatar-large">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (1).jpeg" alt="Noa Balilos" class="profile-avatar-img">
+        </figure>
+        
+        <div class="profile-name-stats">
+          <h1 class="profile-username">Noa Balilos</h1>
+          <p class="profile-location">📍 Tel Aviv</p>
+        </div>
+
+        <div class="profile-stats-inline">
+          <div class="stat">
+            <span class="stat-number">42</span>
+            <span class="stat-label">posts</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">1.2K</span>
+            <span class="stat-label">followers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">384</span>
+            <span class="stat-label">following</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bio -->
+      <div class="profile-bio-section">
+        <p class="profile-bio" dir="auto">
+          Food lover & explorer 🍽️ Always searching for the best hidden gems in the city. 
+          Photography enthusiast who eats with her eyes first! 📸
+        </p>
+      </div>
+
+      <!-- Ranked Favorite Spots -->
+      <div class="pinned-favorites ranked">
+        <div class="pinned-favorites-header">
+          <span class="pin-icon">⭐</span>
+          <span class="pinned-title">Top 5 Favorite Spots</span>
+          <button class="edit-favorites-btn" onclick="showNotImplemented()">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+          </button>
+        </div>
+        <div class="pinned-favorites-row ranked">
+          <a href="#" class="pinned-spot rank-1" onclick="showNotImplemented(); return false;">
+            <span class="rank-badge gold">1</span>
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.36.12.jpeg" alt="Baan Thai">
+            <span class="pinned-spot-name">Baan Thai</span>
+          </a>
+          <a href="#" class="pinned-spot rank-2" onclick="showNotImplemented(); return false;">
+            <span class="rank-badge silver">2</span>
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13.jpeg" alt="Burger Bar">
+            <span class="pinned-spot-name">Burger Bar</span>
+          </a>
+          <a href="#" class="pinned-spot rank-3" onclick="showNotImplemented(); return false;">
+            <span class="rank-badge bronze">3</span>
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (6).jpeg" alt="Thai House">
+            <span class="pinned-spot-name">Thai House</span>
+          </a>
+          <a href="#" class="pinned-spot rank-4" onclick="showNotImplemented(); return false;">
+            <span class="rank-badge">4</span>
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.37.46.jpeg" alt="Ramen House">
+            <span class="pinned-spot-name">Ramen House</span>
+          </a>
+          <a href="#" class="pinned-spot rank-5" onclick="showNotImplemented(); return false;">
+            <span class="rank-badge">5</span>
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.41.10.jpeg" alt="Trattoria">
+            <span class="pinned-spot-name">Trattoria</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Posts - 3 Column Grid -->
+    <section class="my-posts-section">
+      <header class="section-head profile-posts-header">
+        <div class="posts-tabs">
+          <button class="posts-tab active">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+            Posts
+          </button>
+          <button class="posts-tab" onclick="showNotImplemented()">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+            Saved
+          </button>
+          <button class="posts-tab" onclick="showNotImplemented()">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/></svg>
+            Tagged
+          </button>
+        </div>
+      </header>
+
+      <div class="posts-grid-3col">
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.12.jpeg" alt="Thai pomelo salad">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 268</span>
+            <span class="overlay-stat">💬 42</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (4).jpeg" alt="Loaded nachos">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 1,243</span>
+            <span class="overlay-stat">💬 89</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (5).jpeg" alt="Chicken wings">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 567</span>
+            <span class="overlay-stat">💬 31</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (6).jpeg" alt="Thai grilled beef">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 892</span>
+            <span class="overlay-stat">💬 67</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13.jpeg" alt="Gourmet burger">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 1,456</span>
+            <span class="overlay-stat">💬 94</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.12 (1).jpeg" alt="Strawberry dessert">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 734</span>
+            <span class="overlay-stat">💬 28</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (7).jpeg" alt="Sashimi">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 982</span>
+            <span class="overlay-stat">💬 56</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.37.46.jpeg" alt="Ramen">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 1,123</span>
+            <span class="overlay-stat">💬 78</span>
+          </div>
+        </article>
+
+        <article class="profile-post-thumbnail" onclick="showNotImplemented()">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.41.10.jpeg" alt="Italian pasta">
+          <div class="post-overlay">
+            <span class="overlay-stat">❤️ 845</span>
+            <span class="overlay-stat">💬 41</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="load-more-wrapper">
+        <button class="btn ghost load-more-btn" onclick="showNotImplemented()">Load More Posts</button>
+      </div>
+    </section>
+    </div><!-- end content-wrapper -->
+  </main>
+
+  <!-- Desktop Right Sidebar -->
+  <aside class="desktop-sidebar right-sidebar">
+    <div class="sidebar-content">
+      <!-- Account Stats -->
+      <div class="sidebar-widget">
+        <div class="widget-header">
+          <h3>Account Stats</h3>
+        </div>
+        <div class="stats-widget">
+          <div class="stat-row">
+            <span class="stat-label">Total Likes</span>
+            <span class="stat-value">8.4K</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Total Comments</span>
+            <span class="stat-value">526</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Profile Views</span>
+            <span class="stat-value">2.1K</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">This Week</span>
+            <span class="stat-value positive">+18%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="sidebar-widget">
+        <div class="widget-header">
+          <h3>Quick Actions</h3>
+        </div>
+        <div class="quick-actions">
+          <button class="quick-action-btn" onclick="window.location.href='index.html'; localStorage.setItem('openPostModal', 'true');">
+            <span>📝</span> New Post
+          </button>
+          <button class="quick-action-btn" onclick="showNotImplemented()">
+            <span>📸</span> Add Story
+          </button>
+          <button class="quick-action-btn" onclick="showNotImplemented()">
+            <span>👥</span> Find Friends
+          </button>
+        </div>
+      </div>
+
+      <!-- Suggested -->
+      <div class="sidebar-widget">
+        <div class="widget-header">
+          <h3>You Might Like</h3>
+        </div>
+        <div class="trending-list">
+          <a href="#" class="trending-item" onclick="showNotImplemented(); return false;">
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (7).jpeg" alt="Omakase Bar" class="trending-img">
+            <div class="trending-info">
+              <span class="trending-name">Omakase Bar</span>
+              <span class="trending-meta">Based on your taste</span>
+            </div>
+          </a>
+          <a href="#" class="trending-item" onclick="showNotImplemented(); return false;">
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.37.46.jpeg" alt="Ramen House" class="trending-img">
+            <div class="trending-info">
+              <span class="trending-name">Ramen House</span>
+              <span class="trending-meta">Friends recommend</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <a class="logo" href="../index.html">
+      <img src="../images/logo.png" alt="FoodieFriends" class="logo-img">
+    </a>
+    <h1 class="mobile-page-title">Profile</h1>
+    <div class="header-actions">
+      <button class="header-btn" onclick="showNotImplemented()">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+      </button>
+      <a href="profile.html" class="header-profile-link">
+        <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (1).jpeg" alt="My Profile" class="header-profile-pic">
+      </a>
+    </div>
+  </header>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav app-bottom-nav" aria-label="Main navigation">
+    <a href="../index.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span class="bottom-nav-label">Feed</span>
+    </a>
+    <a href="friends.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+      <span class="bottom-nav-label">Friends</span>
+    </a>
+    <button class="bottom-nav-item add-post-highlight" onclick="window.location.href='index.html'; localStorage.setItem('openPostModal', 'true');">
+      <div class="add-post-icon-wrapper">
+        <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+      </div>
+      <span class="bottom-nav-label">Post</span>
+    </button>
+    <a href="explore.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+      <span class="bottom-nav-label">Explore</span>
+    </a>
+    <a href="collaborations.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M16.5 12c1.38 0 2.49-1.12 2.49-2.5S17.88 7 16.5 7C15.12 7 14 8.12 14 9.5s1.12 2.5 2.5 2.5zM9 11c1.66 0 2.99-1.34 2.99-3S10.66 5 9 5C7.34 5 6 6.34 6 8s1.34 3 3 3zm7.5 3c-1.83 0-5.5.92-5.5 2.75V19h11v-2.25c0-1.83-3.67-2.75-5.5-2.75zM9 13c-2.33 0-7 1.17-7 3.5V19h7v-2.25c0-.85.33-2.34 2.37-3.47C10.5 13.1 9.66 13 9 13z"/></svg>
+      <span class="bottom-nav-label">Collab</span>
+    </a>
+  </nav>
+
+  <!-- jQuery Library -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Main JavaScript with shared functions -->
+  <script src="../JavaScript/main.js"></script>
+  
+  <script>
+    /* ========================================
+       Profile Page JavaScript
+    ======================================== */
+
+    // Show "Coming Soon" modal
+    function showNotImplemented() {
+      document.getElementById('not-implemented-modal').classList.add('show');
+    }
+
+    // Close modal
+    function closeModal() {
+      document.getElementById('not-implemented-modal').classList.remove('show');
+    }
+
+    // Close modal when clicking outside
+    var modal = document.getElementById('not-implemented-modal');
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === this) {
+          closeModal();
+        }
+      });
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
+
+  <!-- Not Implemented Modal -->
+  <div class="modal-overlay" id="not-implemented-modal">
+    <div class="modal-content">
+      <span class="modal-icon">🚧</span>
+      <h2>Coming Soon!</h2>
+      <p>This feature is not yet implemented.<br>We're working hard to bring it to you soon!</p>
+      <button class="modal-close-btn" onclick="closeModal()">Got it!</button>
+    </div>
+  </div>
+
+</body>
+</html>

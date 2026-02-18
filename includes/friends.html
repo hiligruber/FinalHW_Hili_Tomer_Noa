@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodieFriends | Find Friends</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="friends-page desktop-layout">
+
+  <!-- Desktop Left Sidebar -->
+  <aside class="desktop-sidebar left-sidebar">
+    <div class="sidebar-content">
+      <!-- Logo -->
+      <a class="sidebar-logo" href="../index.html">
+        <img src="../images/logo.png" alt="FoodieFriends" class="logo-img">
+      </a>
+
+      <!-- Search -->
+      <div class="sidebar-search">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" placeholder="Search friends, places..." class="sidebar-search-input">
+      </div>
+
+      <!-- New Post Button - Separated -->
+      <div class="sidebar-new-post">
+        <button class="sidebar-post-btn-main" onclick="window.location.href='index.html'; localStorage.setItem('openPostModal', 'true');">
+          <div class="sidebar-post-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+          </div>
+          <span>Post</span>
+        </button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <a href="../index.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          <span>Feed</span>
+        </a>
+        <a href="friends.html" class="sidebar-nav-item active">
+          <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span>Friends</span>
+        </a>
+        <a href="explore.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+          <span>Explore</span>
+        </a>
+        <a href="collaborations.html" class="sidebar-nav-item">
+          <svg viewBox="0 0 24 24"><path d="M16.5 12c1.38 0 2.49-1.12 2.49-2.5S17.88 7 16.5 7C15.12 7 14 8.12 14 9.5s1.12 2.5 2.5 2.5zM9 11c1.66 0 2.99-1.34 2.99-3S10.66 5 9 5C7.34 5 6 6.34 6 8s1.34 3 3 3zm7.5 3c-1.83 0-5.5.92-5.5 2.75V19h11v-2.25c0-1.83-3.67-2.75-5.5-2.75zM9 13c-2.33 0-7 1.17-7 3.5V19h7v-2.25c0-.85.33-2.34 2.37-3.47C10.5 13.1 9.66 13 9 13z"/></svg>
+          <span>Collaborations</span>
+        </a>
+      </nav>
+
+      <!-- User Profile at Bottom -->
+      <div class="sidebar-user">
+        <div class="sidebar-theme-toggle">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69zM12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+          <span>Light Mode</span>
+        </div>
+        <a href="profile.html" class="sidebar-user-card">
+          <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (1).jpeg" alt="Your profile" class="sidebar-user-avatar">
+          <div class="sidebar-user-info">
+            <span class="sidebar-user-name">Noa Balilos</span>
+            <span class="sidebar-user-role">Foodie Expert</span>
+          </div>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="content-wrapper">
+    <!-- Page Header -->
+    <header class="feed-header">
+      <h1 class="feed-title">Find Friends</h1>
+      <div class="header-search-wrapper">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="search" id="friend-search" placeholder="Search coming soon..." class="search-input" disabled>
+      </div>
+    </header>
+
+    <!-- Friend Requests -->
+    <section class="friend-requests-section">
+      <h3>Friend Requests <span class="count-badge">2</span></h3>
+      <div class="requests-row">
+        <div class="request-card">
+          <div class="avatar-small avatar-pink">R</div>
+          <div class="request-info">
+            <span class="name">Ronit Shemesh</span>
+            <span class="mutual">12 mutual friends</span>
+          </div>
+          <div class="request-actions">
+            <button class="btn-accept" onclick="showNotImplemented()">Accept</button>
+            <button class="btn-reject" onclick="rejectFriend(this)">✕</button>
+          </div>
+        </div>
+        <div class="request-card">
+          <div class="avatar-small avatar-yellow">D</div>
+          <div class="request-info">
+            <span class="name">Danny Abraham</span>
+            <span class="mutual">5 mutual friends</span>
+          </div>
+          <div class="request-actions">
+            <button class="btn-accept" onclick="showNotImplemented()">Accept</button>
+            <button class="btn-reject" onclick="rejectFriend(this)">✕</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended Users Section (styled like Friend Requests) -->
+    <section class="friend-requests-section recommended-section">
+      <h3>Recommended for You <a href="#" onclick="showNotImplemented(); return false;" class="see-all-link">See all</a></h3>
+
+      <div class="users-grid">
+        <!-- User Card 1 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-pink">R</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Ronit Shemesh</h3>
+          </div>
+          <p class="user-location">Tel Aviv • 42 reviews</p>
+          <p class="user-bio" dir="auto">אוהבת לגלות מסעדות חדשות, בעיקר אוכל ים תיכוני 🌱</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Vegetarian</span>
+            <span class="pref-tag">Italian</span>
+            <span class="pref-tag">Mediterranean</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+
+        <!-- User Card 2 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-cyan">A</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Amit Barak</h3>
+          </div>
+          <p class="user-location">Jerusalem • 67 reviews</p>
+          <p class="user-bio" dir="auto">Amateur chef, specializing in Asian cuisine 🍜</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Asian</span>
+            <span class="pref-tag">Japanese</span>
+            <span class="pref-tag">Thai</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+
+        <!-- User Card 3 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-gold">S</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Shira Golan</h3>
+          </div>
+          <p class="user-location">Haifa • 31 reviews</p>
+          <p class="user-bio" dir="auto">Love brunch and coffee shops. Always searching for the perfect croissant 🥐</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Brunch</span>
+            <span class="pref-tag">Coffee</span>
+            <span class="pref-tag">Pastries</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+
+        <!-- User Card 4 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-green">A</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Alon David</h3>
+          </div>
+          <p class="user-location">Ramat Gan • 95 reviews</p>
+          <p class="user-bio" dir="auto">Food blogger focusing on steaks. BBQ expert 🥩</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Meat</span>
+            <span class="pref-tag">Steak</span>
+            <span class="pref-tag">BBQ</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+
+        <!-- User Card 5 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-tan">L</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Lee Mizrahi</h3>
+          </div>
+          <p class="user-location">Beer Sheva • 28 reviews</p>
+          <p class="user-bio" dir="auto">Nutrition student, interested in healthy and vegan food 🥗</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Vegan</span>
+            <span class="pref-tag">Healthy</span>
+            <span class="pref-tag">Gluten-free</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+
+        <!-- User Card 6 -->
+        <article class="user-card-compact">
+          <div class="user-avatar-large avatar-dark">B</div>
+          <div class="user-name-container">
+            <h3 class="user-name-reccomended-card">Ben Ariel</h3>
+          </div>
+          <p class="user-location">Eilat • 54 reviews</p>
+          <p class="user-bio" dir="auto">Tour guide, knows every corner of Eilat. Seafood expert 🦐</p>
+          <div class="user-preferences">
+            <span class="pref-tag">Seafood</span>
+            <span class="pref-tag">Fish</span>
+            <span class="pref-tag">Beach</span>
+          </div>
+          <button class="btn primary add-friend-btn" onclick="showNotImplemented()">
+            <span class="btn-text">Add Friend</span>
+          </button>
+        </article>
+      </div>
+    </section>
+    </div><!-- end content-wrapper -->
+  </main>
+
+  <!-- Desktop Right Sidebar -->
+  <aside class="desktop-sidebar right-sidebar">
+    <div class="sidebar-content">
+      <!-- My Friends -->
+      <div class="sidebar-widget">
+        <div class="widget-header">
+          <h3>My Friends</h3>
+          <span class="count-badge-small">5</span>
+        </div>
+        <div class="friends-mini-list">
+          <a href="profile.html" class="friend-mini-item">
+            <div class="avatar-tiny avatar-coral">N</div>
+            <span>Noa B.</span>
+            <span class="status-dot online"></span>
+          </a>
+          <a href="profile.html" class="friend-mini-item">
+            <div class="avatar-tiny avatar-peach">H</div>
+            <span>Hillel G.</span>
+          </a>
+          <a href="profile.html" class="friend-mini-item">
+            <div class="avatar-tiny avatar-mint">M</div>
+            <span>Mia C.</span>
+            <span class="status-dot online"></span>
+          </a>
+          <a href="profile.html" class="friend-mini-item">
+            <div class="avatar-tiny avatar-blue">G</div>
+            <span>Galit R.</span>
+          </a>
+          <a href="profile.html" class="friend-mini-item">
+            <div class="avatar-tiny avatar-lavender">Y</div>
+            <span>Yoni L.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Popular Restaurants -->
+      <div class="sidebar-widget">
+        <div class="widget-header">
+          <h3>Popular with Friends</h3>
+        </div>
+        <div class="trending-list">
+          <a href="#" class="trending-item" onclick="showNotImplemented(); return false;">
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (7).jpeg" alt="Omakase Bar" class="trending-img">
+            <div class="trending-info">
+              <span class="trending-name">Omakase Bar</span>
+              <span class="trending-meta">3 friends visited</span>
+            </div>
+          </a>
+          <a href="#" class="trending-item" onclick="showNotImplemented(); return false;">
+            <img src="../images/WhatsApp Image 2026-02-16 at 14.37.46.jpeg" alt="Ramen House" class="trending-img">
+            <div class="trending-info">
+              <span class="trending-name">Ramen House</span>
+              <span class="trending-meta">2 friends visited</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Invite Friends -->
+      <div class="sidebar-widget">
+        <div class="invite-card">
+          <span class="invite-icon">📧</span>
+          <h4>Invite Friends</h4>
+          <p>Know someone who loves food? Invite them to join!</p>
+          <button class="invite-btn" onclick="showNotImplemented()">Send Invite</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <a class="logo" href="../index.html">
+      <img src="../images/logo.png" alt="FoodieFriends" class="logo-img">
+    </a>
+    <h1 class="mobile-page-title">Friends</h1>
+    <div class="header-actions">
+      <button class="header-btn" onclick="showNotImplemented()">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+      </button>
+      <a href="profile.html" class="header-profile-link">
+        <img src="../images/WhatsApp Image 2026-02-16 at 14.36.13 (1).jpeg" alt="My Profile" class="header-profile-pic">
+      </a>
+    </div>
+  </header>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav app-bottom-nav" aria-label="Main navigation">
+    <a href="../index.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span class="bottom-nav-label">Feed</span>
+    </a>
+    <a href="friends.html" class="bottom-nav-item active">
+      <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+      <span class="bottom-nav-label">Friends</span>
+    </a>
+    <button class="bottom-nav-item add-post-highlight" onclick="window.location.href='index.html'; localStorage.setItem('openPostModal', 'true');">
+      <div class="add-post-icon-wrapper">
+        <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+      </div>
+      <span class="bottom-nav-label">Post</span>
+    </button>
+    <a href="explore.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+      <span class="bottom-nav-label">Explore</span>
+    </a>
+    <a href="collaborations.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M16.5 12c1.38 0 2.49-1.12 2.49-2.5S17.88 7 16.5 7C15.12 7 14 8.12 14 9.5s1.12 2.5 2.5 2.5zM9 11c1.66 0 2.99-1.34 2.99-3S10.66 5 9 5C7.34 5 6 6.34 6 8s1.34 3 3 3zm7.5 3c-1.83 0-5.5.92-5.5 2.75V19h11v-2.25c0-1.83-3.67-2.75-5.5-2.75zM9 13c-2.33 0-7 1.17-7 3.5V19h7v-2.25c0-.85.33-2.34 2.37-3.47C10.5 13.1 9.66 13 9 13z"/></svg>
+      <span class="bottom-nav-label">Collab</span>
+    </a>
+  </nav>
+
+  <!-- jQuery Library -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Main JavaScript with shared functions -->
+  <script src="../JavaScript/main.js"></script>
+  
+  <script>
+    /* ========================================
+       Friends Page JavaScript
+       - Handles friend requests and search
+    ======================================== */
+
+    // Send friend request
+    function addFriend(btn) {
+      btn.classList.add('added');
+      btn.querySelector('.btn-text').textContent = 'Request Sent';
+      btn.disabled = true;
+      showFeedback('Friend request sent! 👋');
+    }
+
+    // Accept a friend request
+    function acceptFriend(btn) {
+      var item = btn.closest('.request-card');
+      item.classList.add('accepted');
+      setTimeout(function() {
+        item.remove();
+      }, 500);
+      showFeedback('Friend added successfully! 🎉');
+    }
+
+    // Reject a friend request
+    function rejectFriend(btn) {
+      var item = btn.closest('.request-card');
+      item.classList.add('rejected');
+      setTimeout(function() {
+        item.remove();
+      }, 500);
+    }
+
+    // Handle search form
+    var searchForm = document.querySelector('.search-form-inline');
+    if (searchForm) {
+      searchForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var query = document.getElementById('friend-search').value;
+        if (query.trim()) {
+          showFeedback('Searching "' + query + '"...');
+        }
+      });
+    }
+
+    // Handle filter tag clicks
+    var filterTags = document.querySelectorAll('.filter-tag');
+    filterTags.forEach(function(tag) {
+      tag.addEventListener('click', function() {
+        // Remove active from all tags
+        filterTags.forEach(function(t) {
+          t.classList.remove('active');
+        });
+        // Add active to clicked tag
+        this.classList.add('active');
+        showFeedback('Filtering by: ' + this.textContent);
+      });
+    });
+
+    // Show toast notification
+    function showFeedback(message) {
+      var existing = document.querySelector('.toast-feedback');
+      if (existing) {
+        existing.remove();
+      }
+      
+      var toast = document.createElement('div');
+      toast.className = 'toast-feedback';
+      toast.textContent = message;
+      document.body.appendChild(toast);
+      
+      setTimeout(function() {
+        toast.classList.add('show');
+      }, 10);
+      
+      setTimeout(function() {
+        toast.classList.remove('show');
+        setTimeout(function() {
+          toast.remove();
+        }, 300);
+      }, 2000);
+    }
+
+    // Show "Coming Soon" modal
+    function showNotImplemented() {
+      document.getElementById('not-implemented-modal').classList.add('show');
+    }
+
+    // Close modal
+    function closeModal() {
+      document.getElementById('not-implemented-modal').classList.remove('show');
+    }
+
+    // Close modal when clicking outside
+    var modal = document.getElementById('not-implemented-modal');
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === this) {
+          closeModal();
+        }
+      });
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
+
+  <!-- Not Implemented Modal -->
+  <div class="modal-overlay" id="not-implemented-modal">
+    <div class="modal-content">
+      <span class="modal-icon">🚧</span>
+      <h2>Coming Soon!</h2>
+      <p>This feature is not yet implemented.<br>We're working hard to bring it to you soon!</p>
+      <button class="modal-close-btn" onclick="closeModal()">Got it!</button>
+    </div>
+  </div>
+
+</body>
+</html>
